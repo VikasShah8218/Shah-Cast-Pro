@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+VBCABLE_Driver_Pack45*/
+VBCABLE_Driver_Pack45.zip
+build/
+dist/
+*.spec
