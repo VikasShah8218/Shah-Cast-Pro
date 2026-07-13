@@ -1,0 +1,6 @@
+# GUI Framework
+PyQt5
+
+# Audio Processing
+sounddevice
+numpy
